@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1900" height="1650" viewBox="0 0 1900 1650">
+<rect width="100%" height="100%" fill="white"/>
+<path d="M 950 200 L 950 295" stroke="#4c5d69" stroke-width="3" fill="none"/>
+<polygon points="950,295 942.9904698384443,278.42090210794805 957.0095301615557,278.42090210794805" fill="#4c5d69"/>
+<text x="950.0" y="233.32" text-anchor="middle" font-family="Arial,sans-serif" font-size="23" font-weight="normal" fill="#1c2b35">iniciar</text>
+<path d="M 950 455 L 340 550" stroke="#4c5d69" stroke-width="3" fill="none"/>
+<polygon points="340,550 355.30298056442393,540.5227226565398 357.4602718597186,554.374803605274" fill="#4c5d69"/>
+<text x="645.0" y="488.32" text-anchor="middle" font-family="Arial,sans-serif" font-size="23" font-weight="normal" fill="#1c2b35">sin éxito / interrupción</text>
+<path d="M 950 455 L 1560 550" stroke="#4c5d69" stroke-width="3" fill="none"/>
+<polygon points="1560,550 1542.5397281402813,554.374803605274 1544.697019435576,540.5227226565398" fill="#4c5d69"/>
+<text x="1255.0" y="488.32" text-anchor="middle" font-family="Arial,sans-serif" font-size="23" font-weight="normal" fill="#1c2b35">selección válida</text>
+<path d="M 1560 710 L 1560 805" stroke="#4c5d69" stroke-width="3" fill="none"/>
+<polygon points="1560,805 1552.9904698384444,788.4209021079481 1567.0095301615556,788.4209021079481" fill="#4c5d69"/>
+<text x="1560.0" y="743.32" text-anchor="middle" font-family="Arial,sans-serif" font-size="23" font-weight="normal" fill="#1c2b35">modelo ajustado</text>
+<path d="M 1560 965 L 950 1060" stroke="#4c5d69" stroke-width="3" fill="none"/>
+<polygon points="950,1060 965.3029805644239,1050.5227226565398 967.4602718597187,1064.3748036052739" fill="#4c5d69"/>
+<text x="1255.0" y="998.32" text-anchor="middle" font-family="Arial,sans-serif" font-size="23" font-weight="normal" fill="#1c2b35">metadatos</text>
+<path d="M 950 1220 L 950 1315" stroke="#4c5d69" stroke-width="3" fill="none"/>
+<polygon points="950,1315 942.9904698384443,1298.420902107948 957.0095301615557,1298.420902107948" fill="#4c5d69"/>
+<text x="950.0" y="1253.32" text-anchor="middle" font-family="Arial,sans-serif" font-size="23" font-weight="normal" fill="#1c2b35">rename completo</text>
+<path d="M 950 1060 L 340 710" stroke="#4c5d69" stroke-width="3" fill="none"/>
+<polygon points="340,710 357.8685876361777,712.1710771262756 350.8917294923364,724.3307441769703" fill="#4c5d69"/>
+<text x="645.0" y="870.82" text-anchor="middle" font-family="Arial,sans-serif" font-size="23" font-weight="normal" fill="#1c2b35">error de escritura</text>
+<rect x="695.0" y="40.0" width="510" height="160" rx="14" fill="#f4f7f9" stroke="#476477" stroke-width="3"/>
+<text x="950" y="129.52" text-anchor="middle" font-family="Arial,sans-serif" font-size="28" font-weight="normal" fill="#1c2b35">Configurada</text>
+<rect x="695.0" y="295.0" width="510" height="160" rx="14" fill="#f4f7f9" stroke="#476477" stroke-width="3"/>
+<text x="950" y="366.52" text-anchor="middle" font-family="Arial,sans-serif" font-size="28" font-weight="normal" fill="#1c2b35">Ajustando folds</text>
+<text x="950" y="402.52" text-anchor="middle" font-family="Arial,sans-serif" font-size="28" font-weight="normal" fill="#1c2b35">Trials COMPLETE / PRUNED / FAIL</text>
+<rect x="85.0" y="550.0" width="510" height="160" rx="14" fill="#f4f7f9" stroke="#476477" stroke-width="3"/>
+<text x="340" y="621.52" text-anchor="middle" font-family="Arial,sans-serif" font-size="28" font-weight="normal" fill="#1c2b35">Fallida o interrumpida</text>
+<text x="340" y="657.52" text-anchor="middle" font-family="Arial,sans-serif" font-size="28" font-weight="normal" fill="#1c2b35">No publicar corrida</text>
+<rect x="1305.0" y="550.0" width="510" height="160" rx="14" fill="#f4f7f9" stroke="#476477" stroke-width="3"/>
+<text x="1560" y="621.52" text-anchor="middle" font-family="Arial,sans-serif" font-size="28" font-weight="normal" fill="#1c2b35">Ganador seleccionado</text>
+<text x="1560" y="657.52" text-anchor="middle" font-family="Arial,sans-serif" font-size="28" font-weight="normal" fill="#1c2b35">Ajuste final</text>
+<rect x="1305.0" y="805.0" width="510" height="160" rx="14" fill="#f4f7f9" stroke="#476477" stroke-width="3"/>
+<text x="1560" y="894.52" text-anchor="middle" font-family="Arial,sans-serif" font-size="28" font-weight="normal" fill="#1c2b35">Calibrando en validación</text>
+<rect x="695.0" y="1060.0" width="510" height="160" rx="14" fill="#f4f7f9" stroke="#476477" stroke-width="3"/>
+<text x="950" y="1149.52" text-anchor="middle" font-family="Arial,sans-serif" font-size="28" font-weight="normal" fill="#1c2b35">Staging temporal</text>
+<rect x="695.0" y="1315.0" width="510" height="160" rx="14" fill="#f4f7f9" stroke="#476477" stroke-width="3"/>
+<text x="950" y="1404.52" text-anchor="middle" font-family="Arial,sans-serif" font-size="28" font-weight="normal" fill="#1c2b35">Guardada por UUID</text>
+</svg>

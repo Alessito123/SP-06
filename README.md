@@ -1,5 +1,21 @@
 # SP-06
 
+## Documentación y entregables técnicos
+
+La [documentación integral](docs/README.md) reúne diez diagramas editables y los
+manuales de instalación, usuario, errores, pruebas, calidad, datos, operación
+científica y mantenimiento. Está disponible también en la opción
+**Documentación y manuales** de `sp06_crisp/app.py`, sin iniciar entrenamiento.
+Los Word consolidados y los artículos en español e inglés se encuentran en
+[`docs/entregables/`](docs/entregables/).
+
+La [evidencia de verificación de esta entrega](docs/evidencia/VERIFICACION.md)
+distingue pruebas ejecutadas de procedimientos pendientes. El término «prueba
+reservada» de algunas etiquetas de la interfaz es histórico: **2019–2021 ya fue
+examinado** y no constituye una evaluación desconocida para el artículo actual.
+Los manuales separan la app original, el CRISP-DM anterior, la web de siete fases
+y el motor científico rolling-origin; sus protocolos no son intercambiables.
+
 La auditoría final y la extensión OMS 2022–2023 están en
 [INFORME_FINAL.md](sp06_crisp/science/final_audit/INFORME_FINAL.md).
 La reproducción mínima usa Python 3.12.9 y research.requirements.txt con

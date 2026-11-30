@@ -1,5 +1,10 @@
 # Guía técnica del entrenamiento SP-06
 
+Esta guía describe el protocolo geográfico de la web, no el rolling-origin del
+artículo auditado. Para instalación y operación completas consultar
+[los manuales actuales](../docs/README.md). El periodo 2019–2021 ya fue examinado:
+su apertura explícita en la web no restablece independencia científica.
+
 ## Paso 1. Problema y referencia
 
 Objetivo. Estimar a un año la probabilidad nacional de muerte prematura por las cuatro ENT del indicador SH.DYN.NCOM.ZS. El manuscrito SP06_Articulo_Mortalidad_Prematura_Siete_Fases.docx y el CSV público definen la unidad país-año, con 440 filas en 20 países. Los valores ilustrativos del manuscrito quedan fuera del flujo de ejecución. Verifica el origen y la huella en Datos y EDA.
@@ -38,7 +43,7 @@ Comprueba que el motor recibe un artefacto guardado y que la prueba se abre por 
 
 ## Paso 7. Validación anidada
 
-Cada estudio TPE utiliza tres grupos internos de países y minimiza el promedio de MAE log. La semilla inicial es 606. MedianPruner compara resultados parciales después del periodo inicial. El ajuste externo usa todos los datos autorizados del fold y evalúa el bloque externo una vez. El candidato se selecciona por menor MAE log medio entre modelos entrenados. Después se repite la búsqueda interna con todo desarrollo y se ajusta el modelo final. El timeout puede modificar el número efectivo de ensayos. Para comparar reproducciones, usa el mismo presupuesto de trials que se completó, las mismas versiones y la misma semilla.
+Cada estudio TPE utiliza tres grupos internos de países y minimiza el promedio de MAE log. La semilla inicial es 606. MedianPruner compara resultados parciales después del periodo inicial. El ajuste externo usa todos los datos autorizados del fold y evalúa el bloque externo una vez. El candidato se selecciona por menor MAE log medio incluyendo persistencia y todos los modelos ajustables. La web informa además el mejor ajustable. Si gana persistencia, no se realiza una búsqueda final de hiperparámetros para ella; en otro caso se repite la búsqueda interna con todo desarrollo. El timeout puede modificar el número efectivo de ensayos. Para comparar reproducciones, usa el mismo presupuesto de trials que se completó, las mismas versiones y la misma semilla.
 
 ## Paso 8. Interfaz
 

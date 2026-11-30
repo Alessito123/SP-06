@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1900" height="1650" viewBox="0 0 1900 1650">
+<rect width="100%" height="100%" fill="white"/>
+<path d="M 950 200 L 950 295" stroke="#4c5d69" stroke-width="3" fill="none"/>
+<polygon points="950,295 942.9904698384443,278.42090210794805 957.0095301615557,278.42090210794805" fill="#4c5d69"/>
+<text x="950.0" y="233.32" text-anchor="middle" font-family="Arial,sans-serif" font-size="23" font-weight="normal" fill="#1c2b35">elegir UUID</text>
+<path d="M 950 455 L 340 550" stroke="#4c5d69" stroke-width="3" fill="none"/>
+<polygon points="340,550 355.30298056442393,540.5227226565398 357.4602718597186,554.374803605274" fill="#4c5d69"/>
+<text x="645.0" y="488.32" text-anchor="middle" font-family="Arial,sans-serif" font-size="23" font-weight="normal" fill="#1c2b35">incompatible</text>
+<path d="M 950 455 L 1560 550" stroke="#4c5d69" stroke-width="3" fill="none"/>
+<polygon points="1560,550 1542.5397281402813,554.374803605274 1544.697019435576,540.5227226565398" fill="#4c5d69"/>
+<text x="1255.0" y="488.32" text-anchor="middle" font-family="Arial,sans-serif" font-size="23" font-weight="normal" fill="#1c2b35">correcta</text>
+<path d="M 1560 710 L 1560 805" stroke="#4c5d69" stroke-width="3" fill="none"/>
+<polygon points="1560,805 1552.9904698384444,788.4209021079481 1567.0095301615556,788.4209021079481" fill="#4c5d69"/>
+<text x="1560.0" y="743.32" text-anchor="middle" font-family="Arial,sans-serif" font-size="23" font-weight="normal" fill="#1c2b35">pronosticar</text>
+<path d="M 1560 710 L 340 805" stroke="#4c5d69" stroke-width="3" fill="none"/>
+<polygon points="340,805 355.98488442583096,796.7245260019242 357.0732379052157,810.7012759477074" fill="#4c5d69"/>
+<text x="950.0" y="743.32" text-anchor="middle" font-family="Arial,sans-serif" font-size="23" font-weight="normal" fill="#1c2b35">acción explícita</text>
+<path d="M 340 965 L 340 1060" stroke="#4c5d69" stroke-width="3" fill="none"/>
+<polygon points="340,1060 332.9904698384443,1043.420902107948 347.0095301615557,1043.420902107948" fill="#4c5d69"/>
+<text x="340.0" y="998.32" text-anchor="middle" font-family="Arial,sans-serif" font-size="23" font-weight="normal" fill="#1c2b35">preparar exportación</text>
+<path d="M 340 1220 L 950 1315" stroke="#4c5d69" stroke-width="3" fill="none"/>
+<polygon points="950,1315 932.5397281402813,1319.3748036052739 934.6970194355761,1305.5227226565398" fill="#4c5d69"/>
+<text x="645.0" y="1253.32" text-anchor="middle" font-family="Arial,sans-serif" font-size="23" font-weight="normal" fill="#1c2b35">bytes listos</text>
+<rect x="695.0" y="40.0" width="510" height="160" rx="14" fill="#f4f7f9" stroke="#476477" stroke-width="3"/>
+<text x="950" y="129.52" text-anchor="middle" font-family="Arial,sans-serif" font-size="28" font-weight="normal" fill="#1c2b35">Sin corrida</text>
+<rect x="695.0" y="295.0" width="510" height="160" rx="14" fill="#f4f7f9" stroke="#476477" stroke-width="3"/>
+<text x="950" y="384.52" text-anchor="middle" font-family="Arial,sans-serif" font-size="28" font-weight="normal" fill="#1c2b35">Validando artefacto</text>
+<rect x="85.0" y="550.0" width="510" height="160" rx="14" fill="#f4f7f9" stroke="#476477" stroke-width="3"/>
+<text x="340" y="621.52" text-anchor="middle" font-family="Arial,sans-serif" font-size="28" font-weight="normal" fill="#1c2b35">Carga rechazada</text>
+<text x="340" y="657.52" text-anchor="middle" font-family="Arial,sans-serif" font-size="28" font-weight="normal" fill="#1c2b35">Hash / versiones / archivos</text>
+<rect x="1305.0" y="550.0" width="510" height="160" rx="14" fill="#f4f7f9" stroke="#476477" stroke-width="3"/>
+<text x="1560" y="639.52" text-anchor="middle" font-family="Arial,sans-serif" font-size="28" font-weight="normal" fill="#1c2b35">Corrida lista</text>
+<rect x="1305.0" y="805.0" width="510" height="160" rx="14" fill="#f4f7f9" stroke="#476477" stroke-width="3"/>
+<text x="1560" y="876.52" text-anchor="middle" font-family="Arial,sans-serif" font-size="28" font-weight="normal" fill="#1c2b35">Inferencia disponible</text>
+<text x="1560" y="912.52" text-anchor="middle" font-family="Arial,sans-serif" font-size="28" font-weight="normal" fill="#1c2b35">Si hay 3 rezagos y año válido</text>
+<rect x="85.0" y="805.0" width="510" height="160" rx="14" fill="#f4f7f9" stroke="#476477" stroke-width="3"/>
+<text x="340" y="876.52" text-anchor="middle" font-family="Arial,sans-serif" font-size="28" font-weight="normal" fill="#1c2b35">Evaluación abierta</text>
+<text x="340" y="912.52" text-anchor="middle" font-family="Arial,sans-serif" font-size="28" font-weight="normal" fill="#1c2b35">Resultados en sesión</text>
+<rect x="85.0" y="1060.0" width="510" height="160" rx="14" fill="#f4f7f9" stroke="#476477" stroke-width="3"/>
+<text x="340" y="1131.52" text-anchor="middle" font-family="Arial,sans-serif" font-size="28" font-weight="normal" fill="#1c2b35">Reporte preparado</text>
+<text x="340" y="1167.52" text-anchor="middle" font-family="Arial,sans-serif" font-size="28" font-weight="normal" fill="#1c2b35">País + corrida + formato</text>
+<rect x="695.0" y="1315.0" width="510" height="160" rx="14" fill="#f4f7f9" stroke="#476477" stroke-width="3"/>
+<text x="950" y="1404.52" text-anchor="middle" font-family="Arial,sans-serif" font-size="28" font-weight="normal" fill="#1c2b35">Archivo descargable</text>
+</svg>

@@ -1,0 +1,16 @@
+sequenceDiagram
+    autonumber
+    participant P0 as CLI o web
+    participant P1 as load_run
+    participant P2 as Disco
+    participant P3 as forecast
+    participant P4 as Salida
+    P0->>P1: Solicitar UUID
+    P1->>P2: Leer manifest y modelo
+    P1->>P1: Validar versiones, features y hash
+    P1->>P0: Modelo, manifiesto y tablas
+    P0->>P3: Historia observada y año
+    P3->>P3: Revisar corte, 3 rezagos y soporte
+    P3->>P3: Predict → expm1 → clip 0–100
+    P3->>P4: Modelo, persistencia y banda
+    P4->>P0: JSON CLI o gráfico web

@@ -1,0 +1,16 @@
+sequenceDiagram
+    autonumber
+    participant P0 as Analista
+    participant P1 as workflow
+    participant P2 as evaluate_test
+    participant P3 as build_report
+    participant P4 as Descarga
+    P0->>P1: Abrir evaluación explícitamente
+    P1->>P2: Corrida, prueba y escala de desarrollo
+    P2->>P1: Métricas y predicciones por celda
+    P1->>P1: Conservar en sesión por UUID
+    P0->>P1: País + PDF / Word / Excel
+    P1->>P3: Datos, tablas y gráfico
+    P3->>P1: Bytes, extensión y MIME
+    P1->>P4: Ofrecer descarga preparada
+    P4->>P0: Archivo del país y corrida elegidos

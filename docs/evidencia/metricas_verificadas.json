@@ -1,0 +1,19 @@
+{
+  "reference_commit": "56c31dff521ec31aff92231544ac4736dacdd381",
+  "date": "2026-11-30",
+  "raw_rows": 440,
+  "experiments": 65,
+  "predictions_checked": 7800,
+  "trial_counts": {
+    "baselines": 0,
+    "ablations": 10800,
+    "trees": 240,
+    "forest_both": 120
+  },
+  "metric_fields_recomputed": 260,
+  "bootstrap_intervals_verified": 65,
+  "max_metric_difference": 2.220446049250313e-16,
+  "who_cells": 38,
+  "who_metrics_verified": true,
+  "training_reexecuted": false
+}

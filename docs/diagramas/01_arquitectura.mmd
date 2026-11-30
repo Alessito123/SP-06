@@ -1,0 +1,19 @@
+flowchart TB
+    U["Analista / Navegador local"]
+    WEB["Streamlit 8502 / sp06_crisp/app.py"]
+    DOC["Documentación / documentation.py + docs/"]
+    WF["Siete fases / workflow.py"]
+    OLD["CRISP histórico / modeling.py"]
+    CLI["Investigación por CLI / research.py"]
+    RUN["Corridas web / runs/ UUID + modelo"]
+    SCI["Evidencia científica / science/ CSV + JSON"]
+    SRC["WDI y OMS / paneles archivados"]
+    ROOT["App original 8501 / app.py + PostgreSQL opcional"]
+    U --> WEB
+    WEB --> DOC
+    WEB --> WF
+    WEB --> OLD
+    WF --> RUN
+    SRC --> WF
+    SRC --> CLI
+    CLI --> SCI

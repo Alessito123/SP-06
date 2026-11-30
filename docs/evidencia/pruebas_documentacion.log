@@ -1,0 +1,11 @@
+test_catalog_assets_and_module_references (test_documentation.DocumentationTest.test_catalog_assets_and_module_references) ... ok
+test_documentation_view_does_not_start_training (test_documentation.DocumentationTest.test_documentation_view_does_not_start_training) ... 2026-11-30 09:10:38.268 WARNING streamlit.runtime.scriptrunner_utils.script_run_context: Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+ok
+test_main_application_routes_to_documentation (test_documentation.DocumentationTest.test_main_application_routes_to_documentation) ... 2026-11-30 09:10:39.141 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+ok
+test_paths_cannot_escape_documentation_root (test_documentation.DocumentationTest.test_paths_cannot_escape_documentation_root) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 32.174s
+
+OK

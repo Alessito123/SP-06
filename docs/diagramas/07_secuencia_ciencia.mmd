@@ -1,0 +1,17 @@
+sequenceDiagram
+    autonumber
+    participant P0 as Investigador
+    participant P1 as research.run
+    participant P2 as Features / modelos
+    participant P3 as Optuna
+    participant P4 as Archivos nuevos
+    P0->>P1: CLI: output nuevo, modelos y presupuesto
+    P1->>P2: Panel archivado y variables previas
+    P1->>P1: Para cada origen 2013–2018
+    P1->>P3: 3 años internos; MAE en pp
+    P3->>P2: Fit solo con años anteriores
+    P3->>P1: Parámetros y trials
+    P1->>P2: Reajustar y predecir año externo
+    P1->>P4: Predicciones parciales y trials
+    P1->>P1: Métricas, bootstrap y calibración previa
+    P1->>P4: Resumen y manifest al terminar

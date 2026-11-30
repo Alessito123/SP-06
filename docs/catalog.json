@@ -1,0 +1,137 @@
+{
+  "version": "2026-11-30",
+  "manuals": [
+    {
+      "id": "01_alcance",
+      "title": "Alcance y mapa de entregables",
+      "path": "manuales/01_alcance.md"
+    },
+    {
+      "id": "02_instalacion",
+      "title": "Manual de instalación",
+      "path": "manuales/02_instalacion.md"
+    },
+    {
+      "id": "03_usuario",
+      "title": "Manual de usuario",
+      "path": "manuales/03_usuario.md"
+    },
+    {
+      "id": "04_errores",
+      "title": "Manual de errores y solución de incidentes",
+      "path": "manuales/04_errores.md"
+    },
+    {
+      "id": "05_pruebas",
+      "title": "Manual de pruebas y aceptación",
+      "path": "manuales/05_pruebas.md"
+    },
+    {
+      "id": "06_calidad",
+      "title": "Manual de calidad y control de cambios",
+      "path": "manuales/06_calidad.md"
+    },
+    {
+      "id": "07_tecnico",
+      "title": "Manual técnico y componentes",
+      "path": "manuales/07_tecnico.md"
+    },
+    {
+      "id": "08_datos",
+      "title": "Manual de datos y reproducibilidad",
+      "path": "manuales/08_datos.md"
+    },
+    {
+      "id": "09_mantenimiento",
+      "title": "Manual de mantenimiento y recuperación",
+      "path": "manuales/09_mantenimiento.md"
+    },
+    {
+      "id": "10_investigacion",
+      "title": "Manual de operación científica y límites del artículo",
+      "path": "manuales/10_investigacion.md"
+    }
+  ],
+  "diagrams": [
+    {
+      "id": "01_arquitectura",
+      "title": "Arquitectura de despliegue y separación de flujos",
+      "note": "Procesos locales; CLI independiente de Streamlit. PostgreSQL solo en el flujo original. No existe una API REST ni una cola de entrenamiento.",
+      "source": "diagramas/01_arquitectura.mmd",
+      "image": "diagramas/01_arquitectura.png",
+      "svg": "diagramas/01_arquitectura.svg"
+    },
+    {
+      "id": "02_componentes",
+      "title": "Componentes y contratos entre módulos",
+      "note": "protocol_v2 y research comparten lectura validada, pero aplican protocolos distintos. Los archivos de ciencia no son corridas Skops del motor web.",
+      "source": "diagramas/02_componentes.mmd",
+      "image": "diagramas/02_componentes.png",
+      "svg": "diagramas/02_componentes.svg"
+    },
+    {
+      "id": "03_secuencia_datos",
+      "title": "Secuencia de carga y validación del panel",
+      "note": "Ante error de datos no se inicia entrenamiento. El mapa no modifica las observaciones.",
+      "source": "diagramas/03_secuencia_datos.mmd",
+      "image": "diagramas/03_secuencia_datos.png",
+      "svg": "diagramas/03_secuencia_datos.svg"
+    },
+    {
+      "id": "04_secuencia_entrenamiento",
+      "title": "Secuencia de entrenamiento y publicación de corrida",
+      "note": "Síncrona y en sesión. Timeout/FAIL puede impedir completar; no existe cola ni reanudación automática de una búsqueda interrumpida.",
+      "source": "diagramas/04_secuencia_entrenamiento.mmd",
+      "image": "diagramas/04_secuencia_entrenamiento.png",
+      "svg": "diagramas/04_secuencia_entrenamiento.svg"
+    },
+    {
+      "id": "05_secuencia_motor",
+      "title": "Secuencia de recuperación e inferencia",
+      "note": "No llama fit. El CLI comprueba además el hash del CSV. Un año con historia incompleta produce error, no una imputación automática.",
+      "source": "diagramas/05_secuencia_motor.mmd",
+      "image": "diagramas/05_secuencia_motor.png",
+      "svg": "diagramas/05_secuencia_motor.svg"
+    },
+    {
+      "id": "06_secuencia_reportes",
+      "title": "Secuencia de evaluación y exportación",
+      "note": "El periodo ya examinado no se convierte en prueba desconocida. La exportación no vuelve a seleccionar modelos.",
+      "source": "diagramas/06_secuencia_reportes.mmd",
+      "image": "diagramas/06_secuencia_reportes.png",
+      "svg": "diagramas/06_secuencia_reportes.svg"
+    },
+    {
+      "id": "07_secuencia_ciencia",
+      "title": "Secuencia de experimento rolling-origin independiente",
+      "note": "No participa engine.load_run ni la selección web. Un directorio parcial no es un experimento completo. No se sobrescribe science/.",
+      "source": "diagramas/07_secuencia_ciencia.mmd",
+      "image": "diagramas/07_secuencia_ciencia.png",
+      "svg": "diagramas/07_secuencia_ciencia.svg"
+    },
+    {
+      "id": "08_estados_datos",
+      "title": "Estados del panel y elegibilidad",
+      "note": "Abstracción del flujo de validación; no existe una tabla persistida de estos estados.",
+      "source": "diagramas/08_estados_datos.mmd",
+      "image": "diagramas/08_estados_datos.png",
+      "svg": "diagramas/08_estados_datos.svg"
+    },
+    {
+      "id": "09_estados_corrida",
+      "title": "Estados de entrenamiento y artefacto",
+      "note": "Un trial PRUNED no implica que toda la corrida haya fallado. La publicación completa ocurre después del rename; no hay pausa/reanudación automática.",
+      "source": "diagramas/09_estados_corrida.mmd",
+      "image": "diagramas/09_estados_corrida.png",
+      "svg": "diagramas/09_estados_corrida.svg"
+    },
+    {
+      "id": "10_estados_inferencia",
+      "title": "Estados de carga evaluación y reporte",
+      "note": "Motor y evaluación pueden consultarse por separado. Cambiar país, corrida o formato requiere preparar el reporte correspondiente.",
+      "source": "diagramas/10_estados_inferencia.mmd",
+      "image": "diagramas/10_estados_inferencia.png",
+      "svg": "diagramas/10_estados_inferencia.svg"
+    }
+  ]
+}

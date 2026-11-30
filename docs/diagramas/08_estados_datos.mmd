@@ -1,0 +1,13 @@
+stateDiagram-v2
+    state "Sin panel elegido" as S
+    state "Bytes recibidos" as R
+    state "Datos rechazados / Mensaje de validación" as E
+    state "Panel válido" as V
+    state "Cobertura insuficiente / Sin folds elegibles" as I
+    state "Rezagos y bloques listos / Entrenamiento habilitable" as P
+    S --> R: cargar
+    R --> E: inválido
+    R --> V: validar
+    V --> I: sin cobertura
+    V --> P: cobertura válida
+    E --> R: corregir archivo

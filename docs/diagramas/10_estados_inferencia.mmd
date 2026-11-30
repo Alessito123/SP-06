@@ -1,0 +1,16 @@
+stateDiagram-v2
+    state "Sin corrida" as S
+    state "Validando artefacto" as L
+    state "Carga rechazada / Hash / versiones / archivos" as X
+    state "Corrida lista" as R
+    state "Inferencia disponible / Si hay 3 rezagos y año válido" as I
+    state "Evaluación abierta / Resultados en sesión" as E
+    state "Reporte preparado / País + corrida + formato" as P
+    state "Archivo descargable" as D
+    S --> L: elegir UUID
+    L --> X: incompatible
+    L --> R: correcta
+    R --> I: pronosticar
+    R --> E: acción explícita
+    E --> P: preparar exportación
+    P --> D: bytes listos

@@ -1,0 +1,19 @@
+sequenceDiagram
+    autonumber
+    participant P0 as Analista
+    participant P1 as workflow
+    participant P2 as evaluate_nested
+    participant P3 as calibrate
+    participant P4 as save_run
+    P0->>P1: Configurar e iniciar
+    P1->>P2: Solo desarrollo y settings
+    P2->>P2: 5 folds; Optuna y 3 grupos internos
+    P2->>P1: Eventos y progreso por trial
+    P2->>P2: Comparar persistencia y ajustables
+    P2->>P1: Modelo ganador y tablas
+    P1->>P3: Errores de validación 2016–2018
+    P3->>P1: Radio empírico de banda
+    P1->>P4: Modelo, metadatos y tablas
+    P4->>P4: Staging, hash, manifiesto y rename
+    P4->>P1: UUID de corrida completa
+    P1->>P0: Mostrar selección y mejor ajustable

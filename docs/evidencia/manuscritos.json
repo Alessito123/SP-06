@@ -1,0 +1,29 @@
+{
+  "date": "2026-11-30",
+  "spanish_source": "Arribasplata Revilla - Herrera Torres.docx",
+  "spanish_source_sha256": "947ad67aec049c9fd34fafc892550da059da1ca9f38f0c255e818cf44f625ca7",
+  "english_source": "Arribasplata_Revilla_Herrera_Torres_English.docx",
+  "english_source_sha256": "8fc6c92d4a114868f593f8c98be9a69d3ae29a4b6e52c75605429b7776bad625",
+  "scientific_reference": "56c31dff521ec31aff92231544ac4736dacdd381",
+  "tables": 3,
+  "figures": 3,
+  "equations": 7,
+  "references": 11,
+  "new_model_comparisons": false,
+  "current_rpmesp_rules_certified": false,
+  "editorial_pending": [
+    "True individual contributions and author forms",
+    "Institutional ethics determination",
+    "Originality and simultaneous-submission declarations",
+    "Jose ORCID if required",
+    "Current journal requirements"
+  ],
+  "changes": [
+    "Academic Spanish revision",
+    "Removed accidentally pasted conclusion paragraph",
+    "Audited native equations restored and numbered",
+    "Added software methods without claims of predictive gain",
+    "Three source URLs and repository restored",
+    "Blank Jose ORCID retained"
+  ]
+}

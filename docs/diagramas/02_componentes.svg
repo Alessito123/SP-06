@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1900" height="1395" viewBox="0 0 1900 1395">
+<rect width="100%" height="100%" fill="white"/>
+<path d="M 950 200 L 340 295" stroke="#4c5d69" stroke-width="3" fill="none"/>
+<polygon points="340,295 355.30298056442393,285.5227226565399 357.4602718597186,299.374803605274" fill="#4c5d69"/>
+<path d="M 950 200 L 1560 295" stroke="#4c5d69" stroke-width="3" fill="none"/>
+<polygon points="1560,295 1542.5397281402813,299.374803605274 1544.697019435576,285.5227226565399" fill="#4c5d69"/>
+<path d="M 340 455 L 340 550" stroke="#4c5d69" stroke-width="3" fill="none"/>
+<polygon points="340,550 332.9904698384443,533.4209021079481 347.0095301615557,533.4209021079481" fill="#4c5d69"/>
+<path d="M 340 455 L 950 550" stroke="#4c5d69" stroke-width="3" fill="none"/>
+<polygon points="950,550 932.5397281402813,554.374803605274 934.6970194355761,540.5227226565398" fill="#4c5d69"/>
+<path d="M 340 455 L 1560 550" stroke="#4c5d69" stroke-width="3" fill="none"/>
+<polygon points="1560,550 1542.9267620947844,555.7012759477074 1544.0151155741692,541.7245260019242" fill="#4c5d69"/>
+<path d="M 950 965 L 340 1060" stroke="#4c5d69" stroke-width="3" fill="none"/>
+<polygon points="340,1060 355.30298056442393,1050.5227226565398 357.4602718597186,1064.3748036052739" fill="#4c5d69"/>
+<path d="M 950 965 L 950 1060" stroke="#4c5d69" stroke-width="3" fill="none"/>
+<polygon points="950,1060 942.9904698384443,1043.420902107948 957.0095301615557,1043.420902107948" fill="#4c5d69"/>
+<path d="M 950 965 L 1560 1060" stroke="#4c5d69" stroke-width="3" fill="none"/>
+<polygon points="1560,1060 1542.5397281402813,1064.3748036052739 1544.697019435576,1050.5227226565398" fill="#4c5d69"/>
+<rect x="695.0" y="40.0" width="510" height="160" rx="14" fill="#f4f7f9" stroke="#476477" stroke-width="3"/>
+<text x="950" y="111.52" text-anchor="middle" font-family="Arial,sans-serif" font-size="28" font-weight="normal" fill="#1c2b35">app.py</text>
+<text x="950" y="147.52" text-anchor="middle" font-family="Arial,sans-serif" font-size="28" font-weight="normal" fill="#1c2b35">Enrutamiento de vistas</text>
+<rect x="85.0" y="295.0" width="510" height="160" rx="14" fill="#f4f7f9" stroke="#476477" stroke-width="3"/>
+<text x="340" y="366.52" text-anchor="middle" font-family="Arial,sans-serif" font-size="28" font-weight="normal" fill="#1c2b35">workflow.py</text>
+<text x="340" y="402.52" text-anchor="middle" font-family="Arial,sans-serif" font-size="28" font-weight="normal" fill="#1c2b35">Sesión y coordinación</text>
+<rect x="1305.0" y="295.0" width="510" height="160" rx="14" fill="#f4f7f9" stroke="#476477" stroke-width="3"/>
+<text x="1560" y="366.52" text-anchor="middle" font-family="Arial,sans-serif" font-size="28" font-weight="normal" fill="#1c2b35">documentation.py</text>
+<text x="1560" y="402.52" text-anchor="middle" font-family="Arial,sans-serif" font-size="28" font-weight="normal" fill="#1c2b35">Catálogo de manuales</text>
+<rect x="85.0" y="550.0" width="510" height="160" rx="14" fill="#f4f7f9" stroke="#476477" stroke-width="3"/>
+<text x="340" y="621.52" text-anchor="middle" font-family="Arial,sans-serif" font-size="28" font-weight="normal" fill="#1c2b35">protocol_v2.py</text>
+<text x="340" y="657.52" text-anchor="middle" font-family="Arial,sans-serif" font-size="28" font-weight="normal" fill="#1c2b35">Validar · dividir · ajustar</text>
+<rect x="695.0" y="550.0" width="510" height="160" rx="14" fill="#f4f7f9" stroke="#476477" stroke-width="3"/>
+<text x="950" y="621.52" text-anchor="middle" font-family="Arial,sans-serif" font-size="28" font-weight="normal" fill="#1c2b35">engine.py</text>
+<text x="950" y="657.52" text-anchor="middle" font-family="Arial,sans-serif" font-size="28" font-weight="normal" fill="#1c2b35">Guardar · cargar · inferir</text>
+<rect x="1305.0" y="550.0" width="510" height="160" rx="14" fill="#f4f7f9" stroke="#476477" stroke-width="3"/>
+<text x="1560" y="621.52" text-anchor="middle" font-family="Arial,sans-serif" font-size="28" font-weight="normal" fill="#1c2b35">visuals.py + reporting.py</text>
+<text x="1560" y="657.52" text-anchor="middle" font-family="Arial,sans-serif" font-size="28" font-weight="normal" fill="#1c2b35">SHAP · gráficos · reportes</text>
+<rect x="695.0" y="805.0" width="510" height="160" rx="14" fill="#f4f7f9" stroke="#476477" stroke-width="3"/>
+<text x="950" y="876.52" text-anchor="middle" font-family="Arial,sans-serif" font-size="28" font-weight="normal" fill="#1c2b35">research.py</text>
+<text x="950" y="912.52" text-anchor="middle" font-family="Arial,sans-serif" font-size="28" font-weight="normal" fill="#1c2b35">Rolling-origin por consola</text>
+<rect x="85.0" y="1060.0" width="510" height="160" rx="14" fill="#f4f7f9" stroke="#476477" stroke-width="3"/>
+<text x="340" y="1131.52" text-anchor="middle" font-family="Arial,sans-serif" font-size="28" font-weight="normal" fill="#1c2b35">research_features.py</text>
+<text x="340" y="1167.52" text-anchor="middle" font-family="Arial,sans-serif" font-size="28" font-weight="normal" fill="#1c2b35">Rezagos y diferencias</text>
+<rect x="695.0" y="1060.0" width="510" height="160" rx="14" fill="#f4f7f9" stroke="#476477" stroke-width="3"/>
+<text x="950" y="1131.52" text-anchor="middle" font-family="Arial,sans-serif" font-size="28" font-weight="normal" fill="#1c2b35">research_models.py</text>
+<text x="950" y="1167.52" text-anchor="middle" font-family="Arial,sans-serif" font-size="28" font-weight="normal" fill="#1c2b35">Learners y baselines</text>
+<rect x="1305.0" y="1060.0" width="510" height="160" rx="14" fill="#f4f7f9" stroke="#476477" stroke-width="3"/>
+<text x="1560" y="1131.52" text-anchor="middle" font-family="Arial,sans-serif" font-size="28" font-weight="normal" fill="#1c2b35">research_calibration.py</text>
+<text x="1560" y="1167.52" text-anchor="middle" font-family="Arial,sans-serif" font-size="28" font-weight="normal" fill="#1c2b35">Cuantiles temporales</text>
+</svg>

@@ -1,0 +1,30 @@
+{
+  "SP06_Diagramas_y_Manuales": {
+    "pages": 31,
+    "outside_page": []
+  },
+  "SP06_Articulo_Mejorado_ES": {
+    "pages": 17,
+    "outside_page": [],
+    "tables": 3,
+    "figures": 3,
+    "native_equations": 7,
+    "references": 11,
+    "body_words": 2871,
+    "abstract_words": 193,
+    "all_numeric_table_cells_match_source": true
+  },
+  "SP06_Article_Improved_EN": {
+    "pages": 16,
+    "outside_page": [],
+    "tables": 3,
+    "figures": 3,
+    "native_equations": 7,
+    "references": 11,
+    "body_words": 2734,
+    "abstract_words": 201,
+    "all_numeric_table_cells_match_source": true
+  },
+  "visual_review": "All source-render pages reviewed; final layout refinements reviewed on changed pages.",
+  "render_engine": "Microsoft Word COM and Poppler; LibreOffice unavailable"
+}

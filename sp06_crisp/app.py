@@ -17,7 +17,12 @@ def trained_run(panel):
 
 
 st.set_page_config(page_title="SP-06 · CRISP-DM", layout="wide")
-workflow = st.sidebar.radio("Versión del estudio", ["Protocolo de siete fases", "CRISP-DM histórico"])
+workflow = st.sidebar.radio("Versión del estudio", ["Protocolo de siete fases", "CRISP-DM histórico", "Documentación y manuales"])
+if workflow == "Documentación y manuales":
+    from documentation import render
+
+    render()
+    st.stop()
 if workflow == "Protocolo de siete fases":
     from workflow import render
 

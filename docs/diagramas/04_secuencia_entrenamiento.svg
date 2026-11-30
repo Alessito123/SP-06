@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1900" height="1570" viewBox="0 0 1900 1570">
+<rect width="100%" height="100%" fill="white"/>
+<rect x="10.0" y="27.5" width="300" height="105" rx="14" fill="#f4f7f9" stroke="#476477" stroke-width="3"/>
+<text x="160.0" y="89.52" text-anchor="middle" font-family="Arial,sans-serif" font-size="28" font-weight="normal" fill="#1c2b35">Analista</text>
+<line x1="160.0" y1="135" x2="160.0" y2="1535" stroke="#b7c3ca" stroke-dasharray="8 6"/>
+<rect x="405.0" y="27.5" width="300" height="105" rx="14" fill="#f4f7f9" stroke="#476477" stroke-width="3"/>
+<text x="555.0" y="89.52" text-anchor="middle" font-family="Arial,sans-serif" font-size="28" font-weight="normal" fill="#1c2b35">workflow</text>
+<line x1="555.0" y1="135" x2="555.0" y2="1535" stroke="#b7c3ca" stroke-dasharray="8 6"/>
+<rect x="800.0" y="27.5" width="300" height="105" rx="14" fill="#f4f7f9" stroke="#476477" stroke-width="3"/>
+<text x="950.0" y="89.52" text-anchor="middle" font-family="Arial,sans-serif" font-size="28" font-weight="normal" fill="#1c2b35">evaluate_nested</text>
+<line x1="950.0" y1="135" x2="950.0" y2="1535" stroke="#b7c3ca" stroke-dasharray="8 6"/>
+<rect x="1195.0" y="27.5" width="300" height="105" rx="14" fill="#f4f7f9" stroke="#476477" stroke-width="3"/>
+<text x="1345.0" y="89.52" text-anchor="middle" font-family="Arial,sans-serif" font-size="28" font-weight="normal" fill="#1c2b35">calibrate</text>
+<line x1="1345.0" y1="135" x2="1345.0" y2="1535" stroke="#b7c3ca" stroke-dasharray="8 6"/>
+<rect x="1590.0" y="27.5" width="300" height="105" rx="14" fill="#f4f7f9" stroke="#476477" stroke-width="3"/>
+<text x="1740.0" y="89.52" text-anchor="middle" font-family="Arial,sans-serif" font-size="28" font-weight="normal" fill="#1c2b35">save_run</text>
+<line x1="1740.0" y1="135" x2="1740.0" y2="1535" stroke="#b7c3ca" stroke-dasharray="8 6"/>
+<path d="M 160.0 200 L 555.0 200" stroke="#4c5d69" stroke-width="3" fill="none"/>
+<polygon points="555.0,200 538.4209021079481,207.00953016155572 538.4209021079481,192.99046983844428" fill="#4c5d69"/>
+<text x="357.5" y="178.5" text-anchor="middle" font-family="Arial,sans-serif" font-size="25" font-weight="normal" fill="#1c2b35">Configurar e iniciar</text>
+<path d="M 555.0 310 L 950.0 310" stroke="#4c5d69" stroke-width="3" fill="none"/>
+<polygon points="950.0,310 933.4209021079481,317.0095301615557 933.4209021079481,302.9904698384443" fill="#4c5d69"/>
+<text x="752.5" y="288.5" text-anchor="middle" font-family="Arial,sans-serif" font-size="25" font-weight="normal" fill="#1c2b35">Solo desarrollo y settings</text>
+<path d="M 950.0 420 L 1035.0 420" stroke="#4c5d69" stroke-width="3" fill="none"/>
+<polygon points="1035.0,420 1018.4209021079481,427.0095301615557 1018.4209021079481,412.9904698384443" fill="#4c5d69"/>
+<path d="M 1035.0 420 L 1035.0 455" stroke="#4c5d69" stroke-width="3" fill="none"/>
+<polygon points="1035.0,455 1027.9904698384444,438.42090210794805 1042.0095301615556,438.42090210794805" fill="#4c5d69"/>
+<path d="M 1035.0 455 L 950.0 455" stroke="#4c5d69" stroke-width="3" fill="none"/>
+<polygon points="950.0,455 966.5790978920519,447.9904698384443 966.5790978920519,462.0095301615557" fill="#4c5d69"/>
+<text x="950.0" y="388.5" text-anchor="middle" font-family="Arial,sans-serif" font-size="25" font-weight="normal" fill="#1c2b35">5 folds; Optuna y 3 grupos internos</text>
+<path d="M 950.0 530 L 555.0 530" stroke="#4c5d69" stroke-width="3" fill="none"/>
+<polygon points="555.0,530 571.5790978920519,522.9904698384443 571.5790978920519,537.0095301615557" fill="#4c5d69"/>
+<text x="752.5" y="508.5" text-anchor="middle" font-family="Arial,sans-serif" font-size="25" font-weight="normal" fill="#1c2b35">Eventos y progreso por trial</text>
+<path d="M 950.0 640 L 1035.0 640" stroke="#4c5d69" stroke-width="3" fill="none"/>
+<polygon points="1035.0,640 1018.4209021079481,647.0095301615557 1018.4209021079481,632.9904698384443" fill="#4c5d69"/>
+<path d="M 1035.0 640 L 1035.0 675" stroke="#4c5d69" stroke-width="3" fill="none"/>
+<polygon points="1035.0,675 1027.9904698384444,658.4209021079481 1042.0095301615556,658.4209021079481" fill="#4c5d69"/>
+<path d="M 1035.0 675 L 950.0 675" stroke="#4c5d69" stroke-width="3" fill="none"/>
+<polygon points="950.0,675 966.5790978920519,667.9904698384443 966.5790978920519,682.0095301615557" fill="#4c5d69"/>
+<text x="950.0" y="608.5" text-anchor="middle" font-family="Arial,sans-serif" font-size="25" font-weight="normal" fill="#1c2b35">Comparar persistencia y ajustables</text>
+<path d="M 950.0 750 L 555.0 750" stroke="#4c5d69" stroke-width="3" fill="none"/>
+<polygon points="555.0,750 571.5790978920519,742.9904698384443 571.5790978920519,757.0095301615557" fill="#4c5d69"/>
+<text x="752.5" y="728.5" text-anchor="middle" font-family="Arial,sans-serif" font-size="25" font-weight="normal" fill="#1c2b35">Modelo ganador y tablas</text>
+<path d="M 555.0 860 L 1345.0 860" stroke="#4c5d69" stroke-width="3" fill="none"/>
+<polygon points="1345.0,860 1328.420902107948,867.0095301615557 1328.420902107948,852.9904698384443" fill="#4c5d69"/>
+<text x="950.0" y="838.5" text-anchor="middle" font-family="Arial,sans-serif" font-size="25" font-weight="normal" fill="#1c2b35">Errores de validación 2016–2018</text>
+<path d="M 1345.0 970 L 555.0 970" stroke="#4c5d69" stroke-width="3" fill="none"/>
+<polygon points="555.0,970 571.5790978920519,962.9904698384443 571.5790978920519,977.0095301615557" fill="#4c5d69"/>
+<text x="950.0" y="948.5" text-anchor="middle" font-family="Arial,sans-serif" font-size="25" font-weight="normal" fill="#1c2b35">Radio empírico de banda</text>
+<path d="M 555.0 1080 L 1740.0 1080" stroke="#4c5d69" stroke-width="3" fill="none"/>
+<polygon points="1740.0,1080 1723.420902107948,1087.0095301615556 1723.420902107948,1072.9904698384444" fill="#4c5d69"/>
+<text x="1147.5" y="1058.5" text-anchor="middle" font-family="Arial,sans-serif" font-size="25" font-weight="normal" fill="#1c2b35">Modelo, metadatos y tablas</text>
+<path d="M 1740.0 1190 L 1825.0 1190" stroke="#4c5d69" stroke-width="3" fill="none"/>
+<polygon points="1825.0,1190 1808.420902107948,1197.0095301615556 1808.420902107948,1182.9904698384444" fill="#4c5d69"/>
+<path d="M 1825.0 1190 L 1825.0 1225" stroke="#4c5d69" stroke-width="3" fill="none"/>
+<polygon points="1825.0,1225 1817.9904698384444,1208.420902107948 1832.0095301615556,1208.420902107948" fill="#4c5d69"/>
+<path d="M 1825.0 1225 L 1740.0 1225" stroke="#4c5d69" stroke-width="3" fill="none"/>
+<polygon points="1740.0,1225 1756.579097892052,1217.9904698384444 1756.579097892052,1232.0095301615556" fill="#4c5d69"/>
+<text x="1500" y="1158.5" text-anchor="middle" font-family="Arial,sans-serif" font-size="25" font-weight="normal" fill="#1c2b35">Staging, hash, manifiesto y rename</text>
+<path d="M 1740.0 1300 L 555.0 1300" stroke="#4c5d69" stroke-width="3" fill="none"/>
+<polygon points="555.0,1300 571.5790978920519,1292.9904698384444 571.5790978920519,1307.0095301615556" fill="#4c5d69"/>
+<text x="1147.5" y="1278.5" text-anchor="middle" font-family="Arial,sans-serif" font-size="25" font-weight="normal" fill="#1c2b35">UUID de corrida completa</text>
+<path d="M 555.0 1410 L 160.0 1410" stroke="#4c5d69" stroke-width="3" fill="none"/>
+<polygon points="160.0,1410 176.57909789205195,1402.9904698384444 176.57909789205195,1417.0095301615556" fill="#4c5d69"/>
+<text x="357.5" y="1388.5" text-anchor="middle" font-family="Arial,sans-serif" font-size="25" font-weight="normal" fill="#1c2b35">Mostrar selección y mejor ajustable</text>
+</svg>

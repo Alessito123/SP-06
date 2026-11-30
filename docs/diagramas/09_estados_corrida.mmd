@@ -1,0 +1,15 @@
+stateDiagram-v2
+    state "Configurada" as C
+    state "Ajustando folds / Trials COMPLETE / PRUNED / FAIL" as T
+    state "Fallida o interrumpida / No publicar corrida" as F
+    state "Ganador seleccionado / Ajuste final" as M
+    state "Calibrando en validación" as B
+    state "Staging temporal" as W
+    state "Guardada por UUID" as G
+    C --> T: iniciar
+    T --> F: sin éxito / interrupción
+    T --> M: selección válida
+    M --> B: modelo ajustado
+    B --> W: metadatos
+    W --> G: rename completo
+    W --> F: error de escritura

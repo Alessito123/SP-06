@@ -1,0 +1,15 @@
+sequenceDiagram
+    autonumber
+    participant P0 as Analista
+    participant P1 as workflow
+    participant P2 as read_data
+    participant P3 as split_panel
+    participant P4 as EDA
+    P0->>P1: Seleccionar CSV o panel público
+    P1->>P2: Enviar bytes (límite 2 MB)
+    P2->>P2: Validar esquema, claves y porcentajes
+    P2->>P1: Devolver panel o ValueError
+    P1->>P3: Construir rezagos y bloques
+    P3->>P1: Devolver calendario y observaciones
+    P1->>P4: Mostrar cobertura, mapa y series
+    P4->>P0: Explicaciones y descargas

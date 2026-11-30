@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1900" height="1140" viewBox="0 0 1900 1140">
+<rect width="100%" height="100%" fill="white"/>
+<path d="M 950 200 L 950 295" stroke="#4c5d69" stroke-width="3" fill="none"/>
+<polygon points="950,295 942.9904698384443,278.42090210794805 957.0095301615557,278.42090210794805" fill="#4c5d69"/>
+<text x="950.0" y="233.32" text-anchor="middle" font-family="Arial,sans-serif" font-size="23" font-weight="normal" fill="#1c2b35">cargar</text>
+<path d="M 950 455 L 340 550" stroke="#4c5d69" stroke-width="3" fill="none"/>
+<polygon points="340,550 355.30298056442393,540.5227226565398 357.4602718597186,554.374803605274" fill="#4c5d69"/>
+<text x="645.0" y="488.32" text-anchor="middle" font-family="Arial,sans-serif" font-size="23" font-weight="normal" fill="#1c2b35">inválido</text>
+<path d="M 950 455 L 1560 550" stroke="#4c5d69" stroke-width="3" fill="none"/>
+<polygon points="1560,550 1542.5397281402813,554.374803605274 1544.697019435576,540.5227226565398" fill="#4c5d69"/>
+<text x="1255.0" y="488.32" text-anchor="middle" font-family="Arial,sans-serif" font-size="23" font-weight="normal" fill="#1c2b35">validar</text>
+<path d="M 1560 710 L 340 805" stroke="#4c5d69" stroke-width="3" fill="none"/>
+<polygon points="340,805 355.98488442583096,796.7245260019242 357.0732379052157,810.7012759477074" fill="#4c5d69"/>
+<text x="950.0" y="743.32" text-anchor="middle" font-family="Arial,sans-serif" font-size="23" font-weight="normal" fill="#1c2b35">sin cobertura</text>
+<path d="M 1560 710 L 1560 805" stroke="#4c5d69" stroke-width="3" fill="none"/>
+<polygon points="1560,805 1552.9904698384444,788.4209021079481 1567.0095301615556,788.4209021079481" fill="#4c5d69"/>
+<text x="1560.0" y="743.32" text-anchor="middle" font-family="Arial,sans-serif" font-size="23" font-weight="normal" fill="#1c2b35">cobertura válida</text>
+<path d="M 340 550 L 55 550" stroke="#4c5d69" stroke-width="3" fill="none"/>
+<polygon points="55,550 71.57909789205193,542.9904698384443 71.57909789205193,557.0095301615557" fill="#4c5d69"/>
+<path d="M 55 550 L 55 455" stroke="#4c5d69" stroke-width="3" fill="none"/>
+<polygon points="55,455 62.00953016155571,471.57909789205195 47.99046983844429,471.57909789205195" fill="#4c5d69"/>
+<path d="M 55 455 L 950 455" stroke="#4c5d69" stroke-width="3" fill="none"/>
+<polygon points="950,455 933.4209021079481,462.0095301615557 933.4209021079481,447.9904698384443" fill="#4c5d69"/>
+<text x="220" y="509.98" text-anchor="middle" font-family="Arial,sans-serif" font-size="22" font-weight="normal" fill="#1c2b35">corregir archivo</text>
+<rect x="695.0" y="40.0" width="510" height="160" rx="14" fill="#f4f7f9" stroke="#476477" stroke-width="3"/>
+<text x="950" y="129.52" text-anchor="middle" font-family="Arial,sans-serif" font-size="28" font-weight="normal" fill="#1c2b35">Sin panel elegido</text>
+<rect x="695.0" y="295.0" width="510" height="160" rx="14" fill="#f4f7f9" stroke="#476477" stroke-width="3"/>
+<text x="950" y="384.52" text-anchor="middle" font-family="Arial,sans-serif" font-size="28" font-weight="normal" fill="#1c2b35">Bytes recibidos</text>
+<rect x="85.0" y="550.0" width="510" height="160" rx="14" fill="#f4f7f9" stroke="#476477" stroke-width="3"/>
+<text x="340" y="621.52" text-anchor="middle" font-family="Arial,sans-serif" font-size="28" font-weight="normal" fill="#1c2b35">Datos rechazados</text>
+<text x="340" y="657.52" text-anchor="middle" font-family="Arial,sans-serif" font-size="28" font-weight="normal" fill="#1c2b35">Mensaje de validación</text>
+<rect x="1305.0" y="550.0" width="510" height="160" rx="14" fill="#f4f7f9" stroke="#476477" stroke-width="3"/>
+<text x="1560" y="639.52" text-anchor="middle" font-family="Arial,sans-serif" font-size="28" font-weight="normal" fill="#1c2b35">Panel válido</text>
+<rect x="85.0" y="805.0" width="510" height="160" rx="14" fill="#f4f7f9" stroke="#476477" stroke-width="3"/>
+<text x="340" y="876.52" text-anchor="middle" font-family="Arial,sans-serif" font-size="28" font-weight="normal" fill="#1c2b35">Cobertura insuficiente</text>
+<text x="340" y="912.52" text-anchor="middle" font-family="Arial,sans-serif" font-size="28" font-weight="normal" fill="#1c2b35">Sin folds elegibles</text>
+<rect x="1305.0" y="805.0" width="510" height="160" rx="14" fill="#f4f7f9" stroke="#476477" stroke-width="3"/>
+<text x="1560" y="876.52" text-anchor="middle" font-family="Arial,sans-serif" font-size="28" font-weight="normal" fill="#1c2b35">Rezagos y bloques listos</text>
+<text x="1560" y="912.52" text-anchor="middle" font-family="Arial,sans-serif" font-size="28" font-weight="normal" fill="#1c2b35">Entrenamiento habilitable</text>
+</svg>

@@ -1,0 +1,19 @@
+flowchart TB
+    APP["app.py / Enrutamiento de vistas"]
+    UI["workflow.py / Sesión y coordinación"]
+    DOC["documentation.py / Catálogo de manuales"]
+    PRO["protocol_v2.py / Validar · dividir · ajustar"]
+    ENG["engine.py / Guardar · cargar · inferir"]
+    VIS["visuals.py + reporting.py / SHAP · gráficos · reportes"]
+    RES["research.py / Rolling-origin por consola"]
+    RFE["research_features.py / Rezagos y diferencias"]
+    RMO["research_models.py / Learners y baselines"]
+    RCA["research_calibration.py / Cuantiles temporales"]
+    APP --> UI
+    APP --> DOC
+    UI --> PRO
+    UI --> ENG
+    UI --> VIS
+    RES --> RFE
+    RES --> RMO
+    RES --> RCA
